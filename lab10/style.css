@@ -1,0 +1,96 @@
+li {
+    margin: 5%;
+  
+}
+
+
+header {
+  background-image: url(images/bacground3.png);
+  background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    max-width: 200%;
+    margin: 0;
+    margin-left: 50px;
+    height: 250px;
+    text-align: center;
+   
+}
+
+header h1 {
+     color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+    padding-top: 10%;
+    margin-left: 11%;
+  
+}
+
+a {
+    color: black;
+}
+
+body {
+    background-color: rgb(29, 85, 150);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(8, 8, 8);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: rgb(31, 31, 31);
+  font-size: 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  overflow: auto;
+}
+
+.sidebar a {
+  display: block;
+  color: rgb(155, 150, 150);
+  padding: 16px;
+  text-decoration: none;
+}
+ 
+
+.sidebar a:hover:not(.active) {
+  background-color: #555;
+  color: rgb(218, 222, 226);;
+}
+
+div.content {
+  margin-left: 200px;
+  padding: 1px 16px;
+  height: 100px;
+ 
+}
+.content {
+text-align: center;
+margin: 4%;
+font-size: 20px;
+}
+
+
+@media screen and (max-width: 700px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  .sidebar a {float: left;}
+  div.content {margin-left: 0;}
+}
+
+@media screen and (max-width: 400px) {
+  .sidebar a {
+    text-align: center;
+    float: none;
+  }
+}
