@@ -1,0 +1,436 @@
+/* Start Events*/
+
+.page_title{
+    text-align: center;
+      font-family: "Passions Conflict", cursive;
+      color: #36020b;
+      font-size: 49px;
+}
+.page_title p {
+font-family: "Dongle", sans-serif;
+font-size: 25px;
+color: #36020b;}
+.event {
+    border-radius: 4%;
+    border: 3px solid #004733 ;
+    background-color: #1f5f4d;
+    padding: 3px;
+}
+
+.event_desc {
+    color: #36020b;
+font-weight: bold;}
+
+.event2 {
+    border-radius: 4%;
+    border: 5px solid #220208 ;
+    background-color: #36020b;
+    padding: 3px;
+}
+
+.event3 {
+    border-radius: 4%;
+    border: 5px solid #004733 ;
+    background-color: #1f5f4d;
+    padding: 3px;
+}
+
+.event4 {
+   border-radius: 4%;
+    border: 5px solid #220208 ;
+    background-color: #36020b;
+    padding: 3px;
+}
+
+.event5 {
+    border-radius: 4%;
+    border: 5px solid #004733 ;
+    background-color: #1f5f4d;
+    padding: 3px;
+}
+
+.month{
+font-size: 50px;
+margin: 0%;
+color: #a67747d7;
+display: inline;
+font-family: "Passions Conflict", cursive;
+font-weight: bold;
+
+}
+
+.day {
+    font-size: 20px;
+    margin: 0%;
+    font-weight: bold;
+    color: #013814;
+      font-family: "Chilanka", cursive;
+      font-size: 30px;
+}
+
+.Etitle { 
+    margin-left: 5%;
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+     color: rgb(162, 205, 243); 
+     font-family: "Cookie", cursive;
+     font-size: 35px;
+}
+
+.Edesc{
+font-size: 15px;
+  color: rgb(162, 205, 243);
+  font-family: "Dongle", sans-serif;
+  font-size: 25px;
+}
+
+/*End of Events*/
+
+/* Start Navigation */
+.topnav {
+overflow: hidden;
+background-color: #36020b;
+text-align: right;
+flex-direction: row;
+margin: 0%;
+}
+
+.topnav a {
+color: rgb(162, 205, 243);
+text-decoration: none;
+text-align: right;
+ margin: 0px;
+ font-size: 30px;
+ font-weight: bold;
+ margin-right: 5%;
+ padding: 1px 2px;
+ font-family: "Cookie", cursive;
+}
+
+.topnav a:hover{
+    color: #1f5f4d;
+}
+
+.topnav .icon{
+    display: none;
+
+}
+
+.topnav a.active {
+  background-color: #a7a7a754;
+  color: #1f5f4d;}
+
+.navphoto {
+  display: flex;
+ height: 2%;
+ margin: 0;
+ width: 9%;
+
+}
+/*End of Navigation*/
+
+/* Start of Footer*/
+
+.footer {
+   margin-left: 10%;
+}
+.bottom{
+font-size: 50px;
+text-align: center;
+  font-family: "Passions Conflict", cursive;
+margin-left: 2%;
+margin-bottom: 3%;
+}
+
+footer {
+background-color: #36020b;
+color: #e7e4e1c4;
+padding-bottom: 1%;
+}
+
+.copyright{
+text-align: center;
+color: rgba(242, 245, 247, 0.201);
+margin: 3%;
+}
+
+.links {
+    text-align: center;
+}
+
+.links a {color: #a67747;
+
+}
+/* End of Footer*/
+
+
+body {
+    background-image: url(images/background.jpg);
+}
+
+
+/*Start of Conact*/
+.contact_box {
+    border: 5px solid #004733 ;
+    background-color: #1f5f4d;
+    color: rgb(162, 205, 243);
+     box-shadow: 5px 5px 5px;
+    width: 55%;
+    padding: 15px;
+    text-align: center;
+    margin: auto;
+    font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+
+
+.contact_pg h2 {
+    font-size: 100px;}
+
+.cpage_title{
+     text-align: center;
+      font-family: "Passions Conflict", cursive;
+      color: #36020b;
+      margin: 2%;
+      font-size: 75px
+}
+/*End of Conact Page */
+
+/* Start of Home Page */
+
+.banner {
+background-image: url(images/banner2.png);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+width: 100%;
+color: aliceblue;
+display: flex;
+flex-direction: column;
+}
+
+h2 {
+    text-align: center;
+    color: #36020b;
+    font-family: "Cookie", cursive;
+font-size: 55px;
+}
+
+
+.banner_text {
+text-align: center;
+color: rgb(162, 205, 243);
+margin-bottom: 20%;
+font-family: "Cookie", cursive;
+margin: 0%;
+font-size: 45px;
+margin-top: 15%;}
+
+.desc {
+    text-align: center;
+    border: 6px solid rgb(162, 205, 243);
+    background-color: #a67747;
+     box-shadow: 5px 5px 5px rgb(162, 205, 243);
+    margin: 7%;
+    color: rgb(162, 205, 243);
+    font-family: "Dongle", sans-serif;
+    font-size: 30px;
+}
+
+.desc h3 {
+    color: rgb(162, 205, 243);
+    font-size: 45px;
+}
+
+.special_menu{display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap: 10px;}
+
+.christmas_tree{
+   display: block;
+   margin: auto;
+    height: auto;
+    max-width: 100%;
+    width: 25%;
+
+}
+
+
+/*End of Home Page*/
+
+/*Start of Menu Page*/
+
+.seasonal_treats {
+    display: grid;
+ grid-template-columns: 3fr 1fr;
+    height: auto;
+    border-radius: 3%;
+    border: 6px solid #004733 ;
+    background-color: #1f5f4d;
+      box-shadow: 5px 5px 5px rgb(162, 205, 243);
+    padding: 5px;
+    margin-top: 10%;
+     font-family: "Dongle", sans-serif;
+     font-size: 30px; 
+font-weight: bold;
+color: rgb(162, 205, 243);
+}
+
+.menu{display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+.seasonal_treats img {
+width: 50%;}
+
+.holiday_fav_desc {
+    font-size: 20px;
+}
+
+.menu_desc {
+    text-align: center;
+    color: #a67747;
+    font-family: "Dongle", sans-serif;
+    font-size: 29px;
+     border: 6px solid rgb(162, 205, 243);
+    background-color: rgba(162, 205, 243, 0.756);
+    border-radius: 100px;
+}
+
+.allergen {
+    border: 6px solid rgb(162, 205, 243);
+    background-color: #a67747be;
+     font-family: "Dongle", sans-serif;
+     color: rgb(162, 205, 243) ;
+    border-radius: 10px;
+    width: 90%;
+    margin: auto;
+     font-size: 29px;
+    padding: 3px;
+    text-align: center;
+     box-shadow: 5px 5px 5px rgb(162, 205, 243);
+
+}
+
+.allergen_desc{
+    font-size: 39px;
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+}
+
+
+.allergen_content {
+    display: inline;
+    margin: 8%;
+}
+
+
+.menu h2 {
+    border: 6px solid rgb(162, 205, 243);
+    background-color: #a677479d ;
+    border-radius: 100px;
+    width: 50%;
+    margin: auto;
+    padding: 3px;
+     box-shadow: 5px 5px 5px rgb(162, 205, 243);}
+/*End of Menu Page*/
+
+/*Start of Hours Page*/
+table, th, td {
+ border: 7px solid #1f5f4d;
+border-collapse: collapse;
+font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+}
+
+table {
+width: 70%;
+margin: 5%;
+background-color: rgb(162, 205, 243);
+ box-shadow: 5px 5px 5px rgb(162, 205, 243);
+color: #a67747;
+margin-right: auto;
+margin-left: auto;
+}
+
+th, td {
+padding: 30px;
+font-family: "Dongle", sans-serif;
+font-size: 29px;}
+
+.table_title{text-align: center;
+      font-family: "Cookie", cursive;
+      color: #36020b;
+      font-size: 70px;}
+
+.reflection {
+border: 6px solid rgb(162, 205, 243);
+    background-color: #a67747be ;
+     font-family: "Dongle", sans-serif;
+     color: rgb(162, 205, 243) ;
+    border-radius: 10px;
+    width: 90%;
+    margin: auto;
+     font-size: 34px;
+    padding: 3px;
+    text-align: center;
+     box-shadow: 5px 5px 5px rgb(162, 205, 243); 
+}
+/*End of Hours Page*/
+
+@media screen and (max-width: 600px) {
+    
+    .topnav a:not(:first-child) {
+        display: none;
+    }
+
+    .topnav a.icon {
+        float: right;
+        display: block;
+    }
+
+    .topnav.responsive {
+        position: relative;
+    }
+
+    .topnav.responsive .icon {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    .topnav.responsive a {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+
+.desc{
+   margin: 3%;
+   padding: 5px;
+   font-size: 20px;
+}
+.desc h3{
+    font-size: 30px;
+}
+.christmas_tree{
+    max-width: 100%;
+    width: 60%;
+}
+
+.special_menu{display: flex;
+flex-direction: column;
+gap: 10px;}
+
+.table_pg {
+    width:70%;
+    font-size: 10px;
+    height: auto;
+}
+
+th, td {
+    padding: 5px;
+}
+
+}
